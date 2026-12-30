@@ -1,0 +1,6 @@
+{
+  "name": "NOVAWARE",
+  "description": "Distributeur marocain de fournitures de bureau, papeterie, consommables d'impression et matériel informatique pour les professionnels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
